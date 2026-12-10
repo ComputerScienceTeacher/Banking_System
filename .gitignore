@@ -1,0 +1,10 @@
+# Compiled output
+a.out
+*.o
+*.obj
+*.exe
+*.out
+# Project binary
+main
+# Build directories
+build/
